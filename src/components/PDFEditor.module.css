@@ -1,0 +1,65 @@
+.root {
+  min-height: 100vh;
+  background: #111;
+  color: #eee;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px 48px;
+  box-sizing: border-box;
+}
+
+.uploaderWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 560px;
+  width: 100%;
+  margin-top: 80px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0 0 8px;
+  color: #888;
+  text-align: center;
+}
+
+.error {
+  color: #f87171;
+  font-size: 14px;
+}
+
+.editorArea {
+  overflow: auto;
+  max-width: 100%;
+  max-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 8px;
+}
+
+.canvasContainer {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+.changeFile {
+  margin-top: 20px;
+  background: none;
+  border: none;
+  color: #4ea8f8;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}

@@ -1,0 +1,11 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.canvas {
+  display: block;
+  max-width: 100%;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.5);
+}

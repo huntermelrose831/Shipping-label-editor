@@ -1,0 +1,22 @@
+/* Sits directly on top of the canvas */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none; /* let clicks fall through to Rnd children */
+}
+
+/* The draggable crop box */
+.handle {
+  pointer-events: all;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.45); /* dims area outside crop */
+  border: 2px solid #4ea8f8;
+  cursor: move;
+  box-sizing: border-box;
+}
+
+/* Transparent fill so content shows through */
+.inner {
+  width: 100%;
+  height: 100%;
+}
